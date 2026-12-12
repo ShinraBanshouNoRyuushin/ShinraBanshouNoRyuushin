@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="docs/assets/hero-banner.svg" alt="ShinraBanshouNoRyuushin" width="100%" />
+  <img src="docs/assets/hero-banner.webp" alt="ShinraBanshouNoRyuushin" width="100%" />
   <br /><br />
   <a href="https://shinrabanshounoryuushin.github.io"><img src="https://img.shields.io/badge/Portfolio-shinrabanshounoryuushin.github.io-EC4899?style=flat-square" alt="Portfolio" /></a>
   <img src="https://img.shields.io/badge/Focus-C%2B%2B23_%C2%B7_Win32_%C2%B7_Networking-6366F1?style=flat-square" alt="Focus" />
